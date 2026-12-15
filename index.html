@@ -1,0 +1,644 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Lokalama — Studi Kasus UI/UX</title>
+  <meta name="description" content="Portofolio studi kasus UI/UX Lokalama: aplikasi untuk menemukan dan mendukung usaha lokal di sekitar kita.">
+  <meta name="theme-color" content="#762F45">
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><symbol id="sparkle" viewBox="456 438 68 63"><path d="M490 440.75C493.75 458.25 501.25 465.75 521.25 469.5C501.25 473.25 493.75 480.75 490 498.25C486.25 480.75 478.75 473.25 458.75 469.5C478.75 465.75 486.25 458.25 490 440.75Z"/></symbol></svg>
+<!--
+  CARA PAKAI:
+  1. Buka script.js, isi bagian CONFIG di paling atas (nama, NIM, kelas, link Figma, link prototype).
+  2. Cari teks berlatar peach seperti [ISI ...] di file ini, lalu ganti dengan data praktikum kamu yang asli.
+  3. Gambar dan layar prototype ada di folder assets/.
+-->
+
+<!-- ================= NAVBAR ================= -->
+<header class="nav" id="nav">
+  <div class="container">
+    <a href="#top" class="brand"><img src="assets/logo-mark.svg" alt="Logo Lokalama"> Lokalama</a>
+    <button class="menu-btn" id="menuBtn" aria-label="Buka menu"><span></span></button>
+    <nav class="nav-links" id="navLinks">
+      <a href="#empathize">Empathize</a>
+      <a href="#define">Define</a>
+      <a href="#ideate">Ideate</a>
+      <a href="#prototype">Prototype</a>
+      <a href="#test">Test</a>
+    </nav>
+  </div>
+</header>
+
+<!-- ================= HERO ================= -->
+<section class="hero" id="top">
+  <div class="container">
+    <div class="hero-grid">
+      <div class="hero-copy">
+        <p class="hero-eyebrow">Merancang untuk usaha lokal</p>
+        <h1>Temukan<br>pesona<br><em>lokal.</em></h1>
+        <p class="hero-text">Ruang digital yang mempertemukan warga dengan usaha, produk, dan jasa di sekitarnya. Ini cerita bagaimana Lokalama dirancang, dari riset sampai prototype.</p>
+        <div class="hero-actions">
+    <a href="#empathize" class="btn">
+        Lihat Perjalanan Desain
+    </a>
+</div>
+      </div>
+      <div class="hero-visual">
+        <div class="circle-bg"></div>
+        <div class="phone-tilt"><img src="assets/screens/beranda-pembeli.webp" alt="Layar beranda Lokalama" data-zoom></div>
+        <div class="sticker s-support"><span>Support<br>Local <svg class="sp"><use href="#sparkle"/></svg></span></div>
+        <div class="sticker s-made"><span>Made for<br>Community <svg class="sp"><use href="#sparkle"/></svg></span></div>
+        <svg class="deco star-lg"><use href="#sparkle"/></svg>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= VISION ================= -->
+<section class="vision" id="vision">
+  <div class="container">
+    <span class="q" aria-hidden="true">&ldquo;</span>
+    <blockquote>Bringing local businesses closer to the  people who need them.</blockquote>
+    <span class="vision-label">Lokalama — Product Vision</span>
+  </div>
+</section>
+
+
+<!-- ================= 0. PROFIL PROYEK ================= -->
+<section class="section" id="profil">
+  <div class="container">
+
+    <div class="section-head reveal">
+      <span class="eyebrow">Profil Proyek</span>
+      <h2 class="section-title">Tentang Lokalama</h2>
+    </div>
+
+    <div class="grid g2">
+
+      <!-- CARD PRODUK -->
+      <div class="card reveal profile-product">
+        <h3>Produk yang Dirancang</h3>
+
+        <p>
+          Lokalama dirancang sebagai upaya untuk mempertemukan masyarakat
+          dengan beragam potensi usaha lokal yang sering kali belum mudah
+          ditemukan. Proyek ini berangkat dari permasalahan terbatasnya
+          visibilitas UMKM dalam memasarkan produk dan layanan, serta
+          sulitnya masyarakat memperoleh informasi usaha lokal secara praktis.
+        </p>
+
+        <p>
+          Melalui perancangan aplikasi mobile, Lokalama menghadirkan
+          pengalaman eksplorasi usaha yang lebih terstruktur dengan
+          mengutamakan kemudahan akses informasi, pengenalan bisnis lokal,
+          dan interaksi langsung antara calon pelanggan dengan pemilik usaha.
+        </p>
+
+        <div class="stat-row">
+          <div class="stat">
+            <strong>2</strong>
+            <small>Peran pengguna</small>
+          </div>
+
+          <div class="stat">
+            <strong>4</strong>
+            <small>Kategori usaha</small>
+          </div>
+
+          <div class="stat">
+            <strong>34</strong>
+            <small>Layar prototype</small>
+          </div>
+        </div>
+      </div>
+
+      <!-- CARD TUJUAN DAN DESIGN GOALS -->
+      <div class="card reveal profile-goals">
+
+        <h3>Tujuan Perancangan</h3>
+
+
+        <div class="design-goals-grid">
+
+          <div class="design-goal">
+            <strong>01</strong>
+            <h4>Easy Discovery</h4>
+            <p>
+              Memudahkan pengguna menemukan usaha lokal melalui kategori dan informasi yang terorganisasi.
+            </p>
+          </div>
+
+          <div class="design-goal">
+            <strong>02</strong>
+            <h4>Business Visibility</h4>
+            <p>
+              Membantu pelaku UMKM memperkenalkan usaha dan memperluas jangkauan promosi secara digital.
+            </p>
+          </div>
+
+          <div class="design-goal">
+            <strong>03</strong>
+            <h4>Seamless Connection</h4>
+            <p>
+              Menghadirkan akses komunikasi langsung antara pembeli dan pemilik usaha melalui WhatsApp.
+            </p>
+          </div>
+
+          <div class="design-goal">
+            <strong>04</strong>
+            <h4>Intuitive Experience</h4>
+            <p>
+              Menciptakan antarmuka yang sederhana, konsisten, dan mudah digunakan oleh pembeli maupun penjual.
+            </p>
+          </div>
+
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+
+
+
+<!-- ================= 1. EMPATHIZE ================= -->
+<section class="section" id="empathize">
+  <div class="container">
+
+    <!-- Section Heading -->
+    <div class="section-head reveal">
+      <span class="eyebrow">Fase 1</span>
+      <h2 class="section-title">Empathize</h2>
+    </div>
+
+    <!-- METODOLOGI & INSIGHT -->
+    <div class="grid g2 empathize-grid">
+
+      <!-- Card Metodologi Riset -->
+      <div class="card reveal empathize-card">
+        <h3 class="empathize-card-title">Metodologi Riset</h3>
+
+        <div class="insight-list">
+
+          <div class="insight-item">
+            <div>
+              <h4>Wawancara</h4>
+              <p>
+                Menggali pengalaman dan kebutuhan calon pengguna
+                dalam mencari informasi serta produk UMKM lokal.
+              </p>
+            </div>
+          </div>
+
+          <div class="insight-item">
+            <div>
+              <h4>Observasi</h4>
+              <p>
+                Mengamati cara masyarakat menemukan dan memperoleh
+                informasi usaha lokal melalui media digital.
+              </p>
+            </div>
+          </div>
+
+          <div class="insight-item">
+            <div>
+              <h4>Kuesioner Singkat</h4>
+              <p>
+                Mengidentifikasi kebiasaan, kendala, dan preferensi
+                pengguna dalam mencari produk atau layanan UMKM.
+              </p>
+            </div>
+          </div>
+
+        </div>
+      </div>
+
+      <!-- Card Key Interview Insights -->
+      <div class="card reveal empathize-card">
+        <h3 class="empathize-card-title">Key Interview Insights</h3>
+
+        <div class="insight-list">
+
+          <div class="insight-item">
+            <div>
+              <h4>Sulit Menemukan UMKM</h4>
+              <p>
+                Kesulitan menemukan usaha lokal yang sesuai
+                karena informasi tersebar di berbagai platform.
+              </p>
+            </div>
+          </div>
+
+          <div class="insight-item">
+            <div>
+              <h4>Informasi Kurang Terpusat</h4>
+              <p>
+                Menginginkan platform yang memudahkan pencarian
+                dan eksplorasi berbagai usaha lokal.
+              </p>
+            </div>
+          </div>
+
+          <div class="insight-item">
+            <div>
+              <h4>Promosi Terbatas</h4>
+              <p>
+                Pelaku UMKM menghadapi kendala dalam memperkenalkan
+                produk dan menjangkau calon pelanggan.
+              </p>
+            </div>
+          </div>
+
+          <div class="insight-item">
+            <div>
+              <h4>Preferensi Desain</h4>
+              <p>
+                Menginginkan tampilan yang menarik, sederhana,
+                informatif, dan mudah digunakan.
+              </p>
+            </div>
+          </div>
+
+        </div>
+      </div>
+
+    </div>
+
+    <!-- DOKUMENTASI FIGMA -->
+    <h3 class="sub-title reveal">
+      Dokumentasi Riset
+      <small>
+        Hasil wawancara, observasi, dan pengumpulan kebutuhan pengguna
+      </small>
+    </h3>
+
+    <figure class="artifact reveal" data-embed="empathize">
+      <div class="artifact-frame"></div>
+    </figure>
+
+  </div>
+</section>
+
+
+
+
+<!-- ================= 2. DEFINE ================= -->
+<section class="section" id="define">
+  <div class="container">
+
+    <!-- Section Heading -->
+    <div class="section-head reveal">
+      <span class="eyebrow">Fase 2</span>
+      <h2 class="section-title">Define</h2>
+    </div>
+
+    <div class="grid g2 define-grid">
+
+      <!-- CARD 1: PRIORITAS MASALAH -->
+      <div class="card reveal define-card">
+        <span class="define-label">01 — Problem Priority</span>
+
+        <p class="define-intro">
+          Permasalahan yang menjadi fokus utama dalam perancangan Lokalama.
+        </p>
+
+        <ol class="define-number-list">
+          <li>
+              Informasi usaha lokal masih tersebar di berbagai platform
+              sehingga sulit ditemukan dalam satu tempat.
+          </li>
+
+          <li>
+              Masyarakat kesulitan memperoleh informasi produk,
+              layanan, dan lokasi UMKM secara praktis.
+          </li>
+
+          <li>
+              Pelaku UMKM membutuhkan media untuk memperkenalkan
+              usaha dan menjangkau calon pelanggan.
+          </li>
+        </ol>
+      </div>
+
+      <!-- CARD 2: PROBLEM STATEMENT -->
+      <div class="card reveal define-card">
+        <span class="define-label">02 — Problem Statement</span>
+        <p>Masyarakat membutuhkan cara yang mudah dan praktis untuk menemukan UMKM lokal serta memperoleh informasi mengenai produk, layanan, dan lokasi usaha. Namun, informasi mengenai UMKM masih tersebar di berbagai platform sehingga menyulitkan masyarakat dalam menemukan usaha yang sesuai dengan kebutuhan mereka. Di sisi lain, pelaku UMKM juga membutuhkan media promosi yang dapat membantu memperkenalkan usaha dan menjangkau lebih banyak calon pelanggan. Oleh karena itu, diperlukan sebuah platform yang dapat menghubungkan masyarakat dengan pelaku UMKM melalui penyajian informasi usaha yang terpusat, terstruktur, dan mudah diakses.</p>
+      </div>
+
+      <!-- CARD 3: HOW MIGHT WE -->
+      <div class="card reveal define-card define-hmw">
+        <span class="define-label">03 — How Might We</span>
+
+        <p class="define-intro">
+          Pertanyaan pemantik untuk menemukan peluang solusi
+          berdasarkan permasalahan pengguna.
+        </p>
+
+        <ol class="define-number-list">
+          <li>
+              Bagaimana kita bisa memudahkan masyarakat menemukan
+              berbagai UMKM lokal dalam satu platform?
+          </li>
+
+          <li>
+              Bagaimana kita bisa menyajikan informasi produk,
+              layanan, dan lokasi usaha secara lebih terstruktur?
+
+          </li>
+
+          <li>
+              Bagaimana kita bisa membantu pelaku UMKM
+              memperkenalkan usaha mereka kepada calon pelanggan?
+          </li>
+        </ol>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+
+<!-- ================= 3. IDEATE ================= -->
+<section class="section" id="ideate">
+  <div class="container">
+    <div class="section-head reveal">
+      <span class="eyebrow">Fase 3</span>
+      <h2 class="section-title">Ideate</h2>
+    </div>
+
+    <div class="grid g2">
+      <figure class="artifact reveal" data-embed="brainstorm">
+        <div class="artifact-frame"></div>
+        <figcaption><span><b>Crazy 8 and Brainstorming.</b></span></figcaption>
+      </figure>
+      <figure class="artifact reveal" data-embed="ukit">
+        <div class="artifact-frame"></div>
+        <figcaption><span><b>UI Kit.</b></span></figcaption>
+      </figure>
+    </div>
+
+    <div class="grid g2">
+      <figure class="artifact reveal" data-embed="userflow">
+        <div class="artifact-frame"></div>
+        <figcaption><span><b>User Flow & Wireframe.</b></span></figcaption>
+      </figure>
+      <figure class="artifact reveal" data-embed="ia">
+        <div class="artifact-frame"></div>
+        <figcaption><span><b>Information Architecture.</b></span></figcaption>
+      </figure>
+    </div>
+  </div>
+</section>
+
+<!-- ================= 4. PROTOTYPE ================= -->
+<section class="section dark" id="prototype">
+  <div class="container">
+    <div class="section-head reveal">
+      <span class="eyebrow">Fase 4</span>
+      <h2 class="section-title">Prototype</h2>
+    </div>
+
+    <h3 class="sub-title reveal">UI Kit<small>Warna, tipografi, dan komponen yang dipakai di seluruh layar.</small></h3>
+    <div class="swatches reveal">
+      <div class="swatch"><i style="background:#762F45"></i><div><b>#762F45</b><small>Maroon utama</small></div></div>
+      <div class="swatch"><i style="background:#D65B81"></i><div><b>#D65B81</b><small>Pink aksen</small></div></div>
+      <div class="swatch"><i style="background:#F7E9EC"></i><div><b style="color:#202A31">#F7E9EC</b><small>Pink muda</small></div></div>
+      <div class="swatch"><i style="background:#D66A35"></i><div><b>#D66A35</b><small>Oranye (penjual)</small></div></div>
+      <div class="swatch"><i style="background:#FFE3C9"></i><div><b>#FFE3C9</b><small>Oranye muda</small></div></div>
+      <div class="swatch"><i style="background:#202A31"></i><div><b>#202A31</b><small>Teks utama</small></div></div>
+    </div>
+    <div class="card type-card reveal" style="margin-top:1.25rem">
+      <div class="aa">Aa</div>
+      <div>
+        <h4>Poppins</h4>
+        <ul>
+          <li>Judul &amp; tombol: SemiBold / Bold</li>
+          <li>Isi &amp; label: Regular / Medium</li>
+          <li>Dipilih karena bentuknya bulat, bersahabat, dan terbaca jelas di layar kecil.</li>
+        </ul>
+      </div>
+    </div>
+    <div class="kit-grid reveal" style="margin-top:1.25rem">
+      <figure><img src="assets/kit/button.webp" alt="Komponen button" loading="lazy" data-zoom><figcaption>Button</figcaption></figure>
+      <figure><img src="assets/kit/input.webp" alt="Komponen user input" loading="lazy" data-zoom><figcaption>User Input</figcaption></figure>
+      <figure><img src="assets/kit/card.webp" alt="Komponen card" loading="lazy" data-zoom><figcaption>Card</figcaption></figure>
+      <figure><img src="assets/kit/tabs.webp" alt="Komponen tabs" loading="lazy" data-zoom><figcaption>Tabs &amp; Navigasi</figcaption></figure>
+      <figure><img src="assets/kit/header.webp" alt="Komponen header" loading="lazy" data-zoom><figcaption>Header</figcaption></figure>
+      <figure><img src="assets/kit/promo.webp" alt="Komponen promo" loading="lazy" data-zoom><figcaption>Promo</figcaption></figure>
+    </div>
+
+    <h3 class="sub-title reveal">Skenario utama: cari usaha &amp; tanya promo<small>Enam layar yang dilewati pembeli, beserta alasan di balik keputusan desainnya.</small></h3>
+    <div class="steps reveal">
+      <article class="step">
+        <div class="phone"><img src="assets/screens/splash.webp" alt="Splash screen" loading="lazy" data-zoom></div>
+        <span class="step-no">1</span>
+        <h4>Splash</h4>
+        <p>Logo dan sambutan singkat. <b>Keputusan:</b> dekorasi bentuk melengkung dan kilau dari logo dipakai agar identitas langsung terasa hangat.</p>
+      </article>
+      <article class="step">
+        <div class="phone"><img src="assets/screens/login-pembeli.webp" alt="Login pembeli" loading="lazy" data-zoom></div>
+        <span class="step-no">2</span>
+        <h4>Masuk</h4>
+        <p>Form login sederhana. <b>Keputusan:</b> satu tombol utama maroon, dan opsi daftar ditaruh di bawah agar tidak mengganggu.</p>
+      </article>
+      <article class="step">
+        <div class="phone"><img src="assets/screens/beranda-pembeli.webp" alt="Beranda pembeli" loading="lazy" data-zoom></div>
+        <span class="step-no">3</span>
+        <h4>Beranda</h4>
+        <p>Pencarian, kategori, dan usaha terdekat. <b>Keputusan:</b> empat kategori besar mudah disentuh, dan daftar diurutkan berdasarkan jarak dari lokasi pengguna.</p>
+      </article>
+      <article class="step">
+        <div class="phone"><img src="assets/screens/hasil-search.webp" alt="Hasil pencarian" loading="lazy" data-zoom></div>
+        <span class="step-no">4</span>
+        <h4>Hasil pencarian</h4>
+        <p>Kartu usaha dengan harga dan jarak. <b>Keputusan:</b> info yang dicari pembeli (kisaran harga &amp; jarak) langsung terlihat tanpa perlu membuka detail.</p>
+      </article>
+      <article class="step">
+        <div class="phone"><img src="assets/screens/detail-usaha.webp" alt="Detail usaha" loading="lazy" data-zoom></div>
+        <span class="step-no">5</span>
+        <h4>Detail usaha</h4>
+        <p>Foto, jam buka, alamat, promo, dan produk. <b>Keputusan:</b> tombol "Hubungi usaha" dibuat tetap menempel di bawah supaya selalu terjangkau.</p>
+      </article>
+      <article class="step">
+        <div class="phone"><img src="assets/screens/promo.webp" alt="Promo dan diskon" loading="lazy" data-zoom></div>
+        <span class="step-no">6</span>
+        <h4>Promo &amp; hubungi</h4>
+        <p>Kartu promo dengan tombol "Tanyakan promo ke usaha". <b>Keputusan:</b> transaksi dialihkan ke WhatsApp karena itu kebiasaan yang sudah dikenal pengguna.</p>
+      </article>
+    </div>
+
+    <h3 class="sub-title reveal">Alur penjual<small>Pemilik usaha mendaftarkan usaha dan produknya.</small></h3>
+    <div class="mini-row reveal">
+      <div class="mini"><div class="phone"><img src="assets/screens/beranda-penjual.webp" alt="Beranda penjual" loading="lazy" data-zoom></div><small>Beranda penjual</small></div>
+      <div class="mini"><div class="phone"><img src="assets/screens/tambah-usaha.webp" alt="Tambah usaha" loading="lazy" data-zoom></div><small>Tambah usaha</small></div>
+      <div class="mini"><div class="phone"><img src="assets/screens/konten-produk.webp" alt="Konten produk" loading="lazy" data-zoom></div><small>Konten produk</small></div>
+      <div class="mini"><div class="phone"><img src="assets/screens/usaha-tersimpan.webp" alt="Usaha tersimpan" loading="lazy" data-zoom></div><small>Usaha tersimpan</small></div>
+    </div>
+
+    <h3 class="sub-title reveal">Prototype interaktif<small>Coba langsung di sini, atau buka di tab baru.</small></h3>
+    <figure class="artifact proto-frame reveal" data-embed="prototype">
+      <div class="artifact-frame"></div>
+    </figure>
+    <div class="proto-cta">
+    <a class="btn btn-pink" data-link="prototypeUrl" href="#" target="_blank" rel="noopener">
+        Buka Prototype di Figma 
+    </a>
+</div>
+  </div>
+</section>
+
+<!-- ================= 5. TEST ================= -->
+<section class="section" id="test">
+  <div class="container">
+    <div class="section-head reveal">
+      <span class="eyebrow">Fase 5</span>
+      <h2 class="section-title">Test</h2>
+    </div>
+
+<div class="test-info-grid">
+
+  <!-- PROFIL PESERTA -->
+  <div class="card reveal participant-card">
+    <h4>Peserta</h4>
+    <p>Profil pengguna yang terlibat dalam pengujian prototype Lokalama.</p>
+
+    <div class="participant-list">
+      <div class="participant-item">
+        <img src="assets/participants/p1.jpg" alt="Foto peserta 1">
+        <div class="participant-info">
+          <strong>P1 - Surya Aji R</strong>
+          <small>20 Tahun</small>
+          <p>Biasanya menggunakan Google Maps, Twitter, Instagram dan Tiktok untuk mencari informasi UMKM</p>
+
+        </div>
+      </div>
+
+      <div class="participant-item">
+        <img src="assets/participants/p2.jpg" alt="Foto peserta 2">
+        <div class="participant-info">
+          <strong>P2 - Lathifah Widya Z</strong>
+          <small>19 Tahun</small>
+          <p>Biasanya menggunakan Instagram dan Google Maps untuk mencari informasi UMKM</p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- INFORMASI PENGUJIAN -->
+  <div class="test-side-info">
+
+    <div class="card reveal">
+      <h4>Metode pengujian</h4>
+      <p>
+        Pengujian dilakukan menggunakan pendekatan
+        <strong>kualitatif</strong> melalui usability testing. Partisipan diminta mencoba prototype Lokalama berdasarkan beberapa skenario tugas yang telah disiapkan. Selama pengujian, dilakukan pengamatan terhadap pengalaman pengguna, kemudahan navigasi, pemahaman fitur, serta kendala yang dialami saat menggunakan aplikasi.
+      </p>
+    </div>
+
+    <div class="card reveal">
+      <h4>Cara mencatat</h4>
+      <p>
+        Data dikumpulkan melalui lembar observasi
+        dan dokumentasi hasil pengujian. Catatan mencakup keberhasilan partisipan dalam menyelesaikan tugas, kesulitan yang dihadapi, tanggapan terhadap tampilan dan fitur, serta saran perbaikan yang diberikan. Hasil pengujian kemudian dianalisis secara deskriptif untuk menentukan aspek yang perlu ditingkatkan.
+      </p>
+    </div>
+
+  </div>
+
+</div>
+
+
+    <h3 class="sub-title reveal">Skenario tugas &amp; hasil<small>Contoh tugas di bawah mengikuti fitur utama Lokalama. Sesuaikan dengan tugas yang kamu pakai.</small></h3>
+    <div class="table-wrap reveal">
+      <table>
+        <thead><tr><th>Tugas</th><th>Berhasil</th><th>Kesulitan pengguna</th><th>Masukan</th></tr></thead>
+        <tbody>
+          <tr><td>T1. Mencari kedai mi terdekat lewat kolom pencarian</td><td class="todo">Ya</td><td class="todo">-</td><td class="todo">-</td></tr>
+          <tr><td>T2. Membuka detail usaha dan menyimpannya ke Favorit</td><td class="todo">Ya</td><td class="todo">-</td><td class="todo">-</td></tr>
+          <tr><td>T3. Melihat daftar usaha yang telah disimpan pada halaman Favorit</td><td class="todo">Ya</td><td class="todo">-</td><td class="todo">-</td></tr>
+          <tr><td>T4. (Penjual) Mendaftarkan usaha dan menambah produk</td><td class="todo">Ya</td><td class="todo">Menemui kesulitan saat mencari menu “tambah produk” karena ada di dalam halaman edit usaha</td><td class="todo">Buat menu “tambah usaha” menjadi lebih mudah untuk ditemukan</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <h3 class="sub-title reveal">Sebelum &amp; sesudah revisi<small>Perubahan utama dan temuan pengujian yang mendasarinya.</small></h3>
+    <div class="ba reveal">
+  <div class="card">
+    <h3>Kondisi Sebelum</h3>
+    <p>
+      - Pengguna kesulitan menemukan menu untuk menambahkan produk karena menu tersebut berada di dalam halaman Edit Usaha.
+    </p>
+  </div>
+
+  <div class="card">
+    <h3>Kondisi Sesudah</h3>
+    <p>
+      - Menu untuk menambahkan produk dibuat lebih mudah ditemukan, misalnya dengan menyediakan tombol atau menu Tambah Produk secara langsung pada halaman pengelolaan usaha.
+    </p>
+  </div>
+</div>
+  </div>
+</section>
+
+<!-- ================= 6. REFLEKSI ================= -->
+<section class="section" id="refleksi" style="padding-top:2rem">
+  <div class="container">
+    <div class="section-head reveal">
+      <span class="eyebrow">Penutup</span>
+      <h2 class="section-title">Refleksi &amp; Hasil Akhir</h2>
+    </div>
+    <div class="grid g3">
+      <div class="card reveal"><h4>Hasil rancangan</h4><p>Menghasilkan prototype Lokalama sebagai platform untuk membantu pengguna menemukan usaha lokal atau UMKM dengan lebih mudah. Prototype mencakup alur pembeli untuk mencari usaha, melihat detail, dan menyimpan usaha ke favorit, serta alur penjual untuk mendaftarkan usaha dan menambahkan produk.</p></div>
+      <div class="card reveal"><h4>Pelajaran</h4><p>Melalui proses Design Thinking, saya belajar bahwa merancang sebuah aplikasi tidak hanya berfokus pada tampilan, tetapi juga perlu memperhatikan kebutuhan dan pengalaman pengguna. Riset, pembuatan prototype, serta pengujian membantu menemukan bagian yang perlu diperbaiki agar aplikasi lebih mudah digunakan.</p></div>
+      <div class="card reveal"><h4>Bisa dikembangkan</h4><p>Lokalama masih dapat dikembangkan dengan menambahkan fitur ulasan dan rating, penyaringan usaha berdasarkan kategori atau lokasi, serta penyempurnaan dashboard penjual. Pengujian juga dapat dilakukan dengan lebih banyak pengguna untuk memperoleh masukan yang lebih beragam.
+
+</p></div>
+    </div>
+    <div class="reflect-highlight reveal" style="margin-top:1.5rem">
+      <h3>Satu keputusan yang berubah</h3>
+      <div class="compare">
+        <div><b>Awalnya</b><small class="todo">Menu Tambah Produk diletakkan di dalam halaman Edit Usaha, sehingga pengguna harus membuka halaman tersebut terlebih dahulu untuk menambahkan produk.</small></div>
+        <div><b>Jadinya</b><small class="todo">Akses menu Tambah Produk dibuat lebih mudah ditemukan pada halaman pengelolaan usaha agar penjual dapat menambahkan produk dengan lebih cepat dan praktis.</small></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= FOOTER ================= -->
+<footer class="footer">
+  <div class="container footer-row">
+    <a href="#top" class="brand"><img src="assets/logo-mark.svg" alt=""> Lokalama</a>
+    <div>
+      <p>Dibuat oleh <span data-bind="nama">[Nama Lengkap]</span> · <span data-bind="nim">[NIM]</span> · <span data-bind="kelas">[Kelas]</span></p>
+      <p class="small">Praktikum Perancangan UI/UX · Teknologi Rekayasa Perangkat Lunak · Politeknik Negeri Madiun · <span id="year"></span></p>
+    </div>
+    <div class="footer-socials">
+  <a href="https://www.instagram.com/tiaramy_/"
+     target="_blank" rel="noopener noreferrer"
+     aria-label="Instagram">
+    <i class="fa-brands fa-instagram"></i>
+  </a>
+
+  <a href="https://github.com/tmlmaya"
+     target="_blank" rel="noopener noreferrer"
+     aria-label="GitHub">
+    <i class="fa-brands fa-github"></i>
+  </a>
+</div> 
+  </div>
+</footer>
+
+<div class="lightbox" id="lightbox"><img alt=""></div>
+<script src="script.js"></script>
+</body>
+</html>
